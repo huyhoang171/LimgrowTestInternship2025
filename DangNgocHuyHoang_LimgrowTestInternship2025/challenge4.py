@@ -20,9 +20,6 @@ def can_form_palindrome(n, k, s):
 
 t = int(input().strip())
 for _ in range(t):
-    try:
-        n, k = map(int, input().split())
-        s = input().strip()
-        print(can_form_palindrome(n, k, s))
-    except EOFError:
-        break
+    n, k = map(int, input().split())
+    s = input().strip()
+    print(can_form_palindrome(n, k, s))
